@@ -1,0 +1,29 @@
+Host github.com
+ ControlMaster auto
+ ControlPath /tmp/user/1000/%r@%h:%p
+ ControlPersist yes
+ ConnectTimeout 1
+ ConnectionAttempts 3
+ Port 22
+ ForwardAgent no
+ ForwardX11 no
+ LogLevel ERROR
+
+Host *.github.com
+ ControlMaster auto
+ ControlPath /tmp/user/1000/%r@%h:%p
+ ControlPersist yes
+ ConnectTimeout 1
+ ConnectionAttempts 3
+ Port 22
+ ForwardAgent no
+ ForwardX11 no
+ LogLevel ERROR
+
+Host *.compute.amazonaws.com
+ ControlMaster auto
+ ControlPath /tmp/user/1000/%r@%h:%p
+ ControlPersist yes
+ ConnectTimeout 1
+ ConnectionAttempts 3
+ Port 22

@@ -1,0 +1,28 @@
+set background=dark
+set nofoldenable
+"filetype plugin on
+syntax on
+"http://vim.wikia.com/wiki/Git_grep
+" :G <pattern> works with this
+func GitGrep(...)
+  let save = &grepprg
+  set grepprg=git\ grep\ -n\ $*
+  let s = 'grep'
+  for i in a:000
+    let s = s . ' ' . i
+  endfor
+  exe s
+  let &grepprg = save
+endfun
+command -nargs=? G call GitGrep(<f-args>)
+
+map <F4> :%s,[[:space:]]\+$,,<CR>
+map <F3> :s,_, ,g<CR>
+au FileType go nmap gd <Plug>(go-def-split)
+
+"vim-go configs
+let g:go_fmt_command = "goimports"
+let g:go_highlight_build_constraints = 1
+"autocmd FileType go compiler golang
+"autocmd FileType puppet source $HOME/.vim/indent/puppet.vim
+

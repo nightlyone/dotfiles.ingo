@@ -1,0 +1,77 @@
+[user]
+	name = Ingo Oeser
+	email = nightlyone@gmail.com
+[color]
+	ui = true
+[alias]
+	bp = buildpackage
+	br = branch
+	bl = branch -vva
+	ci = commit -v
+	co = checkout
+	di = diff
+	dic = diff --cached
+	distclean = clean -fdx
+	fixup = commit --amend -C HEAD
+	human = name-rev --name-only --refs=refs/heads/*
+	last = log -1 HEAD
+	lol = log --graph --decorate --oneline
+	pi = cherry-pick
+	ph = push origin HEAD
+	pa = !git push && git push --tags
+	pd = !git push -n && git push -n --tags
+	rh = reset --hard
+	st = status -sb
+	unstage = reset HEAD --
+	sup = "!git submodule sync; git submodule update --init --recursive"
+	sgrep = "!f() { git grep \"$1\"; git submodule foreach \"git grep '$1'; true\" | grep -B 1 \"$1\"; }; f"
+# go core development coderview git extension
+	change = codereview change
+	gofmt = codereview gofmt
+	mail = codereview mail
+	pending = codereview pending
+	submit = codereview submit
+	sync = codereview sync
+[core]
+	whitespace = trailing-space,space-before-tab
+	autocrlf = input
+[log]
+	decorate = true
+	follow = true
+[merge]
+	tool = vimdiff
+[credential]
+	helper = cache --timeout=3600
+
+[pull]
+	rebase = true
+
+[branch]
+	autosetuprebase = always
+	autosetupmerge = always
+
+[rerere]
+	enabled = 1
+[apply]
+	whitespace = fix
+
+[url "git@github.com:Jimdo/"]
+	InsteadOf = https://github.com/Jimdo/
+	InsteadOf = git://github.com/Jimdo/
+
+[url "git@bitbucket.org:veeseo/"]
+	InsteadOf = https://bitbucket.org/veeseo/
+	InsteadOf = git://bitbucket.org/veeseo/
+
+[url "git@github.com:nightlyone/"]
+	InsteadOf = https://github.com/nightlyone/
+	InsteadOf = git://github.com/nightlyone/
+
+[url "git@github.com:mthie/"]
+	InsteadOf = git://github.com/mthie/
+	InsteadOf = https://github.com/mthie/
+
+[push]
+	default = simple
+[http]
+	cookiefile = /home/ioe/.gitcookies
