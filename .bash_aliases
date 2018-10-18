@@ -9,6 +9,9 @@ alias elm-test='docker run -it --rm -v "$(pwd):/code" -w "/code" -e "HOME=/tmp" 
 alias elm-reactor='docker run -it --rm -v "$(pwd):/code" -w "/code" -e "HOME=/tmp" -p 8000:8000 -u $UID:$GID codesimple/elm:0.18 reactor -a 0.0.0.0'
 alias elm-format='docker run -it -v "$(pwd)":/workdir -w /workdir unibeautify/elm-format'
 
+# container top for docker
+alias ctop='docker run --rm -ti --name=ctop  -v /var/run/docker.sock:/var/run/docker.sock quay.io/vektorlab/ctop:latest'
+
 
 function dclean() {
 	docker ps -a -q | xargs -0 --no-run-if-empty docker rm
