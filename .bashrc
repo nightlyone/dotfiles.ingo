@@ -113,3 +113,16 @@ export GOPATH=$HOME/sources/go
 
 export PAGER=$(which less)
 eval "$(direnv hook bash)"
+
+# fnm
+FNM_PATH="/home/ioe/.local/share/fnm"
+if [ -d "$FNM_PATH" ]; then
+  export PATH="$FNM_PATH:$PATH"
+  eval "$(fnm env --use-on-cd --corepack-enabled --shell bash)"
+fi
+
+# Hermes Agent command
+case ":$PATH:" in *":$HOME/.local/bin:"*) ;; *) export PATH="$HOME/.local/bin:$PATH" ;; esac
+
+# opencode
+export PATH=/home/ioe/.opencode/bin:$PATH

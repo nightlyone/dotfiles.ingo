@@ -1,6 +1,6 @@
 [user]
 	name = Ingo Oeser
-	email = nightlyone@gmail.com
+	email = nightlyone@googlemail.com
 [color]
 	ui = true
 [alias]
@@ -17,6 +17,8 @@
 	last = log -1 HEAD
 	lol = log --graph --decorate --oneline
 	pi = cherry-pick
+	pure = pull --rebase origin main
+	pp = pull --prune
 	ph = push origin HEAD
 	pa = !git push && git push --tags
 	pd = !git push -n && git push -n --tags
@@ -75,3 +77,5 @@
 	default = simple
 [http]
 	cookiefile = /home/ioe/.gitcookies
+[init]
+	defaultBranch = main
