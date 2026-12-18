@@ -1,0 +1,59 @@
+{
+  "workbench.enableExperiments": false,
+  "workbench.settings.enableNaturalLanguageSearch": false,
+  "go.autocompleteUnimportedPackages": true,
+  "go.alternateTools": {
+    "go": "/snap/go/current/bin/go",
+    "customFormatter": "golangci-lint",
+  },
+  "go.coverOnSave": true,
+  "go.coverOnSingleTest": true,
+  "go.inferGopath": true,
+  "go.lintTool": "golangci-lint",
+  "go.lintFlags": [
+    "--path-mode=abs",
+    "--fast-only"
+  ],
+  "go.formatTool": "custom",
+  "go.formatFlags": [
+    "fmt",
+    "--stdin"
+  ],
+  "go.useCodeSnippetsOnFunctionSuggest": true,
+  "go.useCodeSnippetsOnFunctionSuggestWithoutType": true,
+  "go.useLanguageServer": true,
+  "[go]": {
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    },
+    "editor.snippetSuggestions": "none"
+  },
+  "[go.mod]": {
+    "editor.formatOnSave": true,
+    "editor.codeActionsOnSave": {
+      "source.organizeImports": "explicit"
+    }
+  },
+  "gopls": {
+    "usePlaceholders": false,
+    "staticcheck": false,
+    "buildFlags": [],
+    "codelenses": {
+      "gc_details": true,
+      "generate": true,
+      "regenerate_cgo": true,
+      "tidy": true,
+      "upgrade_dependency": true,
+      "vendor": false,
+    },
+  },
+  "window.zoomLevel": 1,
+  "editor.formatOnSave": true,
+  "go.enableCodeLens": {
+    "references": false,
+    "runtest": true
+  },
+  "go.toolsManagement.autoUpdate": true,
+  "editor.inlineSuggest.enabled": true,
+}
